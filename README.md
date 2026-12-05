@@ -62,7 +62,7 @@ Nobody pushes straight to `main` or `develop`. Both branches are protected.
 |---|---|
 | Make your first change | [CONTRIBUTING.md](CONTRIBUTING.md) |
 | Know the branch, commit, and release rules | [docs/WORKFLOW.md](docs/WORKFLOW.md) |
-| Use AI tools and disclose it properly | [docs/AI_USAGE.md](docs/AI_USAGE.md) |
+| Note which AI model you used | [docs/AI_USAGE.md](docs/AI_USAGE.md) |
 | Point an AI coding tool at this project | [AGENTS.md](AGENTS.md) |
 | See why we made a big choice | [docs/DECISIONS.md](docs/DECISIONS.md) |
 | Know who holds which account | [docs/HANDOFF.md](docs/HANDOFF.md) |
@@ -81,10 +81,10 @@ This section gets updated when the skeleton lands.
 
 Steps go here once the skeleton lands. The first pull request should fill this in.
 
-## 🤖 AI is allowed. Hiding it is not.
+## 🤖 AI tools
 
-Use any tool you like. Add an `Assisted-by: <tool> (<model>)` line to your commit
-and fill in the AI section of the pull request. Details are in
+Use whatever tools help you. We just log which model was used so we can look back
+later. Add an `Assisted-by: <tool> (<model>)` line to your commit. Details are in
 [docs/AI_USAGE.md](docs/AI_USAGE.md).
 
 ## 👥 People
